@@ -1,6 +1,6 @@
 # Data Analysis Quiz
 
-This project contains a simple browser-based quiz built in a single file: `quiz.html`.
+This project contains a simple browser-based quiz built in a single file: `index.html`.
 
 The quiz uses HTML5, CSS3, and JavaScript in one standalone page. It does not require login, a server, or any external library.
 
@@ -20,7 +20,7 @@ The quiz uses HTML5, CSS3, and JavaScript in one standalone page. It does not re
 
 ## How To Use
 
-1. Open `quiz.html` in a web browser.
+1. Open `index.html` in a web browser.
 2. Enter your name in the name field.
 3. Answer all 15 questions.
 4. Click `Submit Quiz`.
@@ -80,5 +80,8 @@ Saved result history remains available unless the user clicks `Reset History`.
 
 ## Files
 
-- `quiz.html` - The complete quiz application.
+- `index.html` - The complete quiz application.
 - `README.md` - Explanation of the project and how it works.
+
+## Run the Quiz online directly from the following Link
+- https://daquiz.netlify.app/

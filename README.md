@@ -82,3 +82,6 @@ Saved result history remains available unless the user clicks `Reset History`.
 
 - `index.html` - The complete quiz application.
 - `README.md` - Explanation of the project and how it works.
+
+## Run the Quiz online directly from the following Link
+- https://daquiz.netlify.app/
